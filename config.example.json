@@ -1,0 +1,17 @@
+{
+  "_comment": "Copy this file to config.json (same folder) and change what you need. Unknown keys are ignored.",
+  "inlineCode": true,
+  "bold": true,
+  "boldUnderscore": false,
+  "italic": true,
+  "strike": true,
+  "bullets": true,
+  "numbers": true,
+  "quote": true,
+  "codeBlock": true,
+  "enterContinues": true,
+  "plainEnterContinues": true,
+  "arrowExitsCodeBlock": true,
+  "backspaceExitsItem": true,
+  "renderUserMessages": true
+}

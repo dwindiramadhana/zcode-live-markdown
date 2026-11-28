@@ -1,0 +1,8 @@
+# local logs
+*.log
+# test dependencies
+tests/node_modules/
+# local overrides (may contain personal preferences)
+config.json
+# macOS
+.DS_Store
